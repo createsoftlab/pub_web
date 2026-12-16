@@ -1,0 +1,312 @@
+/* =========================================
+   RED TAP PUB - LIGHT ADMIN LOGIN STYLESHEET
+   ========================================= */
+
+:root {
+  --admin-bg: #f6f4f0;
+  --admin-surface: #ffffff;
+  --admin-soft: #fdfbfa;
+  --admin-ink: #181213;
+  --admin-muted: #5e5557;
+  --admin-border: #e5ded9;
+  --admin-red: #e11d2e;
+  --admin-red-dark: #b91c1c;
+  --admin-red-soft: rgba(225, 29, 46, 0.1);
+  --font-display: 'Big Shoulders Display', sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+body.admin-light-body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--admin-bg);
+  background-image:
+    radial-gradient(circle at 12% 15%, rgba(225, 29, 46, 0.08), transparent 40%),
+    radial-gradient(circle at 88% 85%, rgba(245, 158, 11, 0.08), transparent 40%);
+  color: var(--admin-ink);
+  font-family: var(--font-body);
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, .admin-brand {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* Top Bar */
+.admin-topbar {
+  background: var(--admin-surface);
+  border-bottom: 1px solid var(--admin-border);
+  padding: 0.9rem 0;
+}
+
+.admin-brand {
+  text-decoration: none;
+  color: var(--admin-ink);
+  font-size: 1.7rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.admin-brand i {
+  color: var(--admin-red);
+}
+
+.admin-badge {
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  background: var(--admin-red-soft);
+  color: var(--admin-red);
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
+.back-site-link {
+  text-decoration: none;
+  color: var(--admin-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: color 0.2s ease;
+}
+
+.back-site-link:hover {
+  color: var(--admin-red);
+}
+
+/* Main Area */
+.admin-login-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 3rem 0;
+}
+
+/* Left Info Card */
+.admin-side-card {
+  background: var(--admin-surface);
+  border: 1px solid var(--admin-border);
+  border-radius: 20px;
+  padding: 2.25rem;
+  box-shadow: 0 12px 30px rgba(24, 18, 19, 0.06);
+  animation: adminFadeUp 0.55s ease forwards;
+}
+
+.side-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--admin-red-soft);
+  color: var(--admin-red);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.admin-side-card h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 0.9rem;
+  color: var(--admin-ink);
+}
+
+.admin-side-card p {
+  color: var(--admin-muted);
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+.admin-perks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  font-size: 0.93rem;
+  font-weight: 500;
+  color: var(--admin-ink);
+}
+
+.admin-perks i {
+  color: var(--admin-red);
+  margin-right: 0.45rem;
+}
+
+/* Right Login Card */
+.login-card {
+  background: var(--admin-surface);
+  border: 1px solid var(--admin-border);
+  border-radius: 20px;
+  padding: 2.2rem 2rem;
+  box-shadow: 0 18px 40px rgba(24, 18, 19, 0.08);
+  animation: adminFadeUp 0.65s ease forwards;
+}
+
+.login-kicker {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--admin-red);
+  margin-bottom: 0.25rem;
+}
+
+.login-card-head h2 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  line-height: 1.05;
+  margin-bottom: 0.35rem;
+  color: var(--admin-ink);
+}
+
+.login-card-head p {
+  color: var(--admin-muted);
+  font-size: 0.94rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--admin-ink);
+}
+
+.light-input-group .input-group-text {
+  background: var(--admin-soft);
+  border: 1px solid var(--admin-border);
+  border-right: 0;
+  color: var(--admin-muted);
+  border-radius: 10px 0 0 10px;
+}
+
+.light-input {
+  background: var(--admin-soft) !important;
+  border: 1px solid var(--admin-border) !important;
+  color: var(--admin-ink) !important;
+  border-radius: 0 10px 10px 0 !important;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.light-input:focus {
+  background: var(--admin-surface) !important;
+  border-color: var(--admin-red) !important;
+  box-shadow: 0 0 0 0.2rem rgba(225, 29, 46, 0.14) !important;
+}
+
+.toggle-pass-btn {
+  border: 0;
+  background: transparent;
+  color: var(--admin-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.toggle-pass-btn:hover {
+  color: var(--admin-red);
+}
+
+.light-check .form-check-input {
+  border-color: #cfc6c0;
+}
+
+.light-check .form-check-input:checked {
+  background-color: var(--admin-red);
+  border-color: var(--admin-red);
+}
+
+.form-check-label,
+.helper-link {
+  font-size: 0.86rem;
+  color: var(--admin-muted);
+  text-decoration: none;
+}
+
+.helper-link:hover {
+  color: var(--admin-red);
+  text-decoration: underline;
+}
+
+.btn-admin-red {
+  background: linear-gradient(135deg, var(--admin-red), var(--admin-red-dark));
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.78rem 1.25rem;
+  font-weight: 700;
+  font-size: 0.98rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: 0 8px 20px rgba(225, 29, 46, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-admin-red:hover {
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(225, 29, 46, 0.32);
+}
+
+.login-status {
+  display: none;
+  padding: 0.8rem 0.95rem;
+  border-radius: 10px;
+  font-size: 0.88rem;
+}
+
+.login-status.is-success {
+  display: block;
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #166534;
+}
+
+.login-status.is-error {
+  display: block;
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+}
+
+.login-card-foot {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--admin-border);
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--admin-muted);
+}
+
+@keyframes adminFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

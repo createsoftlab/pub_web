@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tonight's Offers &amp; Deals | Red Tap Pub</title>
+  <meta name="description" content="Happy hour buckets, tower combos, wing nights, and weekend pitcher deals at Red Tap Pub.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-cup-straw"></i> Red Tap
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-ember" href="index.html#reserve">Book a table</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ OFFERS PAGE HEADER ============ -->
+  <header class="page-hero">
+    <div class="hero-glow"></div>
+    <div class="container position-relative z-2">
+      <div class="open-sign mb-3">
+        <span class="dot"></span> Happy Hour Live &bull; <strong>5:00 PM &ndash; 8:00 PM</strong>
+      </div>
+      <h1 class="hero-title">
+        <span class="line">Cold buckets.</span>
+        <span class="line red">Hotter deals.</span>
+      </h1>
+      <p class="hero-sub">Grab tonight's draught towers, beer buckets, and kitchen combos before the clock runs out.</p>
+    </div>
+  </header>
+
+  <!-- ============ OFFERS SECTION ============ -->
+  <section class="section section-alt" id="offers">
+    <div class="container">
+      <div class="filter-wrap">
+        <!-- Hidden radios for pure CSS filtering -->
+        <input class="visually-hidden" type="radio" name="ofilter" id="o-all" checked>
+        <input class="visually-hidden" type="radio" name="ofilter" id="o-happy">
+        <input class="visually-hidden" type="radio" name="ofilter" id="o-combo">
+        <input class="visually-hidden" type="radio" name="ofilter" id="o-bucket">
+
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 section-head reveal">
+          <div>
+            <h2>Tonight's Tap &amp; Table Deals</h2>
+            <p class="mb-0">Bigger pours, loaded platters, and serious savings for the whole crew.</p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="filter-tabs" role="group" aria-label="Filter offers">
+            <label for="o-all">All Deals</label>
+            <label for="o-happy">Happy Hour</label>
+            <label for="o-combo">Combos</label>
+            <label for="o-bucket">Buckets &amp; Towers</label>
+          </div>
+        </div>
+
+        <!-- Larger 2-Column / 3-Column Grid for Bigger Cards -->
+        <div class="row g-4 g-lg-5">
+
+          <!-- Offer 1 -->
+          <div class="col-md-6 col-lg-4 prod reveal" data-type="bucket" style="--delay: 0.05s;">
+            <article class="offer-card">
+              <div class="offer-img">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="Ice cold beer bucket with six bottles" loading="lazy">
+                <span class="offer-badge">SAVE 25%</span>
+                <span class="offer-time"><i class="bi bi-clock"></i> All Night</span>
+              </div>
+              <div class="offer-body">
+                <span class="offer-cat">Beer Bucket</span>
+                <h3>6-Bottle Ice Bucket</h3>
+                <p>Six ice-cold Lion Lager or Carlsberg bottles packed in crushed ice with a complimentary bowl of spicy roasted peanuts.</p>
+                <div class="offer-foot">
+                  <div class="price-box">
+                    <span class="old-price">Rs. 4,800</span>
+                    <strong class="new-price">Rs. 3,600</strong>
+                  </div>
+                  <a href="index.html#reserve" class="btn btn-ember">Claim Deal <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Offer 2 -->
+          <div class="col-md-6 col-lg-4 prod reveal" data-type="combo" style="--delay: 0.15s;">
+            <article class="offer-card featured-deal">
+              <div class="offer-img">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80" alt="Heineken beer tower and platter of buffalo wings" loading="lazy">
+                <span class="offer-badge hot">MOST POPULAR</span>
+                <span class="offer-time"><i class="bi bi-fire"></i> Group Deal</span>
+              </div>
+              <div class="offer-body">
+                <span class="offer-cat">Tower + Bite Combo</span>
+                <h3>The Squad Tower Feast</h3>
+                <p>One 3-litre Heineken draught tower paired with 12 spicy Buffalo Wings, Devilled Chicken, and a basket of loaded cheese fries.</p>
+                <div class="offer-foot">
+                  <div class="price-box">
+                    <span class="old-price">Rs. 9,500</span>
+                    <strong class="new-price">Rs. 7,450</strong>
+                  </div>
+                  <a href="index.html#reserve" class="btn btn-ember">Claim Deal <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Offer 3 -->
+          <div class="col-md-6 col-lg-4 prod reveal" data-type="happy" style="--delay: 0.25s;">
+            <article class="offer-card">
+              <div class="offer-img">
+                <img src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&w=800&q=80" alt="Two freshly poured golden draught beer pints" loading="lazy">
+                <span class="offer-badge">BUY 2 GET 1</span>
+                <span class="offer-time"><i class="bi bi-hourglass-split"></i> 5 PM &ndash; 8 PM</span>
+              </div>
+              <div class="offer-body">
+                <span class="offer-cat">Happy Hour Special</span>
+                <h3>Triple Pint Sundowner</h3>
+                <p>Order any two chilled draught pints between 5 PM and 8 PM and get your third freshly poured pint completely on the house.</p>
+                <div class="offer-foot">
+                  <div class="price-box">
+                    <span class="old-price">Rs. 2,250</span>
+                    <strong class="new-price">Rs. 1,500</strong>
+                  </div>
+                  <a href="index.html#reserve" class="btn btn-ember">Claim Deal <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Offer 4 -->
+          <div class="col-md-6 col-lg-4 prod reveal" data-type="combo" style="--delay: 0.35s;">
+            <article class="offer-card">
+              <div class="offer-img">
+                <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=800&q=80" alt="Crispy hot wings and cold glass of stout" loading="lazy">
+                <span class="offer-badge">SAVE Rs. 800</span>
+                <span class="offer-time"><i class="bi bi-calendar-event"></i> Wednesdays</span>
+              </div>
+              <div class="offer-body">
+                <span class="offer-cat">Wings &amp; Pints</span>
+                <h3>Red-Hot Wing Platter</h3>
+                <p>16 blazing hot wings tossed in house ghost-chili glaze, blue cheese dip, celery sticks, and two ice-cold draught mugs.</p>
+                <div class="offer-foot">
+                  <div class="price-box">
+                    <span class="old-price">Rs. 3,900</span>
+                    <strong class="new-price">Rs. 3,100</strong>
+                  </div>
+                  <a href="index.html#reserve" class="btn btn-ember">Claim Deal <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Offer 5 -->
+          <div class="col-md-6 col-lg-4 prod reveal" data-type="bucket" style="--delay: 0.45s;">
+            <article class="offer-card">
+              <div class="offer-img">
+                <img src="https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=800&q=80" alt="Chilled Corona beer bottles with fresh lime wedges" loading="lazy">
+                <span class="offer-badge">SAVE 20%</span>
+                <span class="offer-time"><i class="bi bi-stars"></i> Weekend Special</span>
+              </div>
+              <div class="offer-body">
+                <span class="offer-cat">Import Crate</span>
+                <h3>Corona &amp; Lime 5-Pack</h3>
+                <p>Five frosty Corona Extra bottles served with fresh hand-cut lime wedges and a side of crispy tortilla chips with salsa.</p>
+                <div class="offer-foot">
+                  <div class="price-box">
+                    <span class="old-price">Rs. 6,000</span>
+                    <strong class="new-price">Rs. 4,800</strong>
+                  </div>
+                  <a href="index.html#reserve" class="btn btn-ember">Claim Deal <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Offer 6 -->
+          <div class="col-md-6 col-lg-4 prod reveal" data-type="happy" style="--delay: 0.55s;">
+            <article class="offer-card">
+              <div class="offer-img">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80" alt="Dark red signature pub cocktails on a bar counter" loading="lazy">
+                <span class="offer-badge">2 FOR 1</span>
+                <span class="offer-time"><i class="bi bi-music-note-beamed"></i> Live Nights</span>
+              </div>
+              <div class="offer-body">
+                <span class="offer-cat">Tap &amp; Spirits</span>
+                <h3>Red-Lit Cocktail Duo</h3>
+                <p>Double up on our signature Red Tap Smoked Old Fashioned or Spicy Mango Margarita during live acoustic &amp; DJ sets.</p>
+                <div class="offer-foot">
+                  <div class="price-box">
+                    <span class="old-price">Rs. 3,400</span>
+                    <strong class="new-price">Rs. 1,700</strong>
+                  </div>
+                  <a href="index.html#reserve" class="btn btn-ember">Claim Deal <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand" href="index.html"><i class="bi bi-cup-straw"></i> Red Tap</a>
+          <p class="mt-3 small-text">Beer, bites and good company since 2017.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Pages</h4>
+          <ul class="foot-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Menu</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Categories</h4>
+          <ul class="foot-links">
+            <li><a href="products.html?cat=draught">Draught</a></li>
+            <li><a href="products.html?cat=bottles">Bottles</a></li>
+            <li><a href="products.html?cat=bites">Bites</a></li>
+            <li><a href="products.html?cat=spirits">Spirits</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h4>Weekly offers by email</h4>
+          <form class="news" id="newsForm" novalidate>
+            <input type="email" class="form-control" id="newsEmail" placeholder="you@example.com" aria-label="Email address" required>
+            <button class="btn btn-ember" type="submit">Join</button>
+          </form>
+          <small class="small-text d-block mt-2" id="newsMsg"></small>
+        </div>
+      </div>
+      <hr>
+      <div class="d-flex flex-wrap justify-content-between gap-2 small-text">
+        <span>&copy; <span id="year">2026</span> Red Tap Pub. Entry for ages 18 and over.</span>
+        <span>Please drink responsibly.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS + Scroll Reveal Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Trigger smooth loading & scroll-reveal animations
+    document.addEventListener("DOMContentLoaded", () => {
+      const reveals = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      reveals.forEach((el) => observer.observe(el));
+    });
+  </script>
+</body>
+</html>

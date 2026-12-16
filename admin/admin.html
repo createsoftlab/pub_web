@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard | Red Tap Pub</title>
+  <meta name="description" content="Red Tap Pub admin dashboard for monitoring draughts, bites, offers, and table bookings.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- External Dashboard CSS -->
+  <link href="../assets/css/admin-dashboard.css" rel="stylesheet">
+</head>
+<body class="dash-body">
+
+  <!-- Pure CSS Sidebar Toggle Control -->
+  <input type="checkbox" id="dash-menu-toggle" class="visually-hidden" aria-label="Toggle sidebar">
+  <label for="dash-menu-toggle" class="dash-backdrop" aria-hidden="true"></label>
+
+  <!-- ============ TOP NAVBAR ============ -->
+  <header class="dash-topbar fixed-top">
+    <div class="d-flex align-items-center gap-2">
+      <label for="dash-menu-toggle" class="dash-menu-btn" aria-label="Toggle navigation menu">
+        <i class="bi bi-list"></i>
+      </label>
+      <a href="admin-dashboard.html" class="dash-brand">
+        <span class="dash-brand-icon"><i class="bi bi-cup-straw"></i></span>
+        <span>Red Tap</span>
+        <span class="dash-chip d-none d-sm-inline">Dashboard</span>
+      </a>
+    </div>
+
+    <div class="d-flex align-items-center gap-2 gap-sm-3">
+      <a href="index.html" class="btn btn-sm dash-btn-ghost">
+        <i class="bi bi-box-arrow-up-right"></i> <span class="d-none d-sm-inline">View Site</span>
+      </a>
+      <div class="dash-profile">
+        <span class="dash-avatar"><i class="bi bi-person-fill"></i></span>
+        <span class="d-none d-md-inline">Admin</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="dash-sidebar" aria-label="Dashboard navigation">
+    <div class="dash-sidebar-top d-lg-none">
+      <span class="small fw-bold text-uppercase text-muted">Menu</span>
+      <label for="dash-menu-toggle" class="btn-close" aria-label="Close sidebar"></label>
+    </div>
+
+    <nav class="dash-nav">
+      <a href="admin.html" class="dash-link is-active">
+        <i class="bi bi-speedometer2"></i>
+        <span>Dashboard</span>
+      </a>
+      <a href="productadd.html" class="dash-link">
+        <i class="bi bi-cup-hot-fill"></i>
+        <span>Products</span>
+        <span class="dash-badge">8</span>
+      </a>
+      <a href="offersadd.html" class="dash-link">
+        <i class="bi bi-tags-fill"></i>
+        <span>Offers</span>
+        <span class="dash-badge">6</span>
+      </a>
+      <a href="#bookings-overview" class="dash-link">
+        <i class="bi bi-calendar2-check"></i>
+        <span>Bookings</span>
+        <span class="dash-badge">5</span>
+      </a>
+    </nav>
+
+    <div class="dash-sidebar-bottom">
+      <div class="dash-status-box">
+        <span class="dash-dot"></span>
+        <div>
+          <strong>Happy Hour Active</strong>
+          <small class="d-block text-muted">Daily 5:00 PM – 8:00 PM</small>
+        </div>
+      </div>
+      <a href="admin-login.html" class="dash-signout mt-3">
+        <i class="bi bi-box-arrow-left"></i> Sign out
+      </a>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN DASHBOARD CONTENT ============ -->
+  <main class="dash-main" id="overview">
+    <div class="container-fluid px-3 px-md-4 px-xl-5">
+
+      <!-- Page Header -->
+      <div class="dash-head">
+        <div>
+          <span class="dash-kicker">Red Tap Pub Control</span>
+          <h1>Admin Dashboard</h1>
+          <p>Overview of draught beers, hot kitchen bites, active deals, and table bookings.</p>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <a href="#quick-manage" class="btn dash-btn-red">
+            <i class="bi bi-plus-lg"></i> Add / Update Item
+          </a>
+          <a href="offers.html" class="btn dash-btn-ghost">
+            <i class="bi bi-percent"></i> Offers Page
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 Stat Cards -->
+      <div class="row g-3 g-md-4 mb-4">
+        <div class="col-6 col-xl-3">
+          <div class="dash-stat">
+            <div class="dash-stat-icon red"><i class="bi bi-cup-straw"></i></div>
+            <div>
+              <span class="dash-stat-label">Menu Products</span>
+              <strong class="dash-stat-val">8</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-xl-3">
+          <div class="dash-stat">
+            <div class="dash-stat-icon amber"><i class="bi bi-droplet-half"></i></div>
+            <div>
+              <span class="dash-stat-label">Beer Brands</span>
+              <strong class="dash-stat-val">4</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-xl-3">
+          <div class="dash-stat">
+            <div class="dash-stat-icon crimson"><i class="bi bi-fire"></i></div>
+            <div>
+              <span class="dash-stat-label">Hot Bites</span>
+              <strong class="dash-stat-val">4</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-xl-3">
+          <div class="dash-stat">
+            <div class="dash-stat-icon green"><i class="bi bi-tags"></i></div>
+            <div>
+              <span class="dash-stat-label">Active Offers</span>
+              <strong class="dash-stat-val">6</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products Table + Active Offers -->
+      <div class="row g-4 mb-4">
+        <div class="col-lg-7" id="products-overview">
+          <div class="dash-card h-100">
+            <div class="dash-card-head">
+              <h2>Featured Products</h2>
+              <span class="dash-pill-note">Crowd Favourites</span>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table dash-table align-middle mb-0">
+                <thead>
+                  <tr>
+                    <th>Item</th>
+                    <th>Type</th>
+                    <th>Tag</th>
+                    <th>Price</th>
+                    <th class="text-end">Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center gap-3">
+                        <img src="https://unsplash.com/photos/jan_kO6sahc/download?force=true&w=600" alt="Lion Lager Pint" class="dash-thumb">
+                        <div>
+                          <div class="fw-bold">Lion Lager Pint</div>
+                          <small class="text-muted">Crisp, golden, ice cold.</small>
+                        </div>
+                      </div>
+                    </td>
+                    <td><span class="cat-badge beer">Beer</span></td>
+                    <td><span class="meta-badge">Draught</span></td>
+                    <td class="fw-bold">Rs. 750</td>
+                    <td class="text-end">
+                      <a href="#quick-manage" class="btn btn-sm dash-act-btn" title="Edit"><i class="bi bi-pencil"></i></a>
+                      <button type="button" class="btn btn-sm dash-act-btn danger" title="Delete"><i class="bi bi-trash"></i></button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center gap-3">
+                        <img src="https://unsplash.com/photos/3HiuMK2tH7Y/download?force=true&w=600" alt="Heineken Tower" class="dash-thumb">
+                        <div>
+                          <div class="fw-bold">Heineken Tower</div>
+                          <small class="text-muted">3 litres for the table.</small>
+                        </div>
+                      </div>
+                    </td>
+                    <td><span class="cat-badge beer">Beer</span></td>
+                    <td><span class="meta-badge">Draught</span></td>
+                    <td class="fw-bold">Rs. 6,400</td>
+                    <td class="text-end">
+                      <a href="#quick-manage" class="btn btn-sm dash-act-btn" title="Edit"><i class="bi bi-pencil"></i></a>
+                      <button type="button" class="btn btn-sm dash-act-btn danger" title="Delete"><i class="bi bi-trash"></i></button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center gap-3">
+                        <img src="https://unsplash.com/photos/Yh9Ut4d3K0A/download?force=true&w=600" alt="Devilled Chicken" class="dash-thumb">
+                        <div>
+                          <div class="fw-bold">Devilled Chicken</div>
+                          <small class="text-muted">Wok-tossed, sticky and spicy.</small>
+                        </div>
+                      </div>
+                    </td>
+                    <td><span class="cat-badge bite">Bite</span></td>
+                    <td><span class="meta-badge">Bite</span></td>
+                    <td class="fw-bold">Rs. 1,650</td>
+                    <td class="text-end">
+                      <a href="#quick-manage" class="btn btn-sm dash-act-btn" title="Edit"><i class="bi bi-pencil"></i></a>
+                      <button type="button" class="btn btn-sm dash-act-btn danger" title="Delete"><i class="bi bi-trash"></i></button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center gap-3">
+                        <img src="https://unsplash.com/photos/R-7_ErUOLxw/download?force=true&w=600" alt="Buffalo Wings (8)" class="dash-thumb">
+                        <div>
+                          <div class="fw-bold">Buffalo Wings (8)</div>
+                          <small class="text-muted">Hot sauce, blue cheese dip.</small>
+                        </div>
+                      </div>
+                    </td>
+                    <td><span class="cat-badge bite">Bite</span></td>
+                    <td><span class="meta-badge">Bite</span></td>
+                    <td class="fw-bold">Rs. 1,490</td>
+                    <td class="text-end">
+                      <a href="#quick-manage" class="btn btn-sm dash-act-btn" title="Edit"><i class="bi bi-pencil"></i></a>
+                      <button type="button" class="btn btn-sm dash-act-btn danger" title="Delete"><i class="bi bi-trash"></i></button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5" id="offers-overview">
+          <div class="dash-card h-100">
+            <div class="dash-card-head">
+              <h2>Active Offers</h2>
+              <span class="dash-pill-note">Tonight's Deals</span>
+            </div>
+
+            <div class="dash-offer-stack">
+              <div class="dash-offer-row">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="6-Bottle Ice Bucket" class="dash-thumb">
+                <div class="flex-grow-1">
+                  <div class="fw-bold">6-Bottle Ice Bucket</div>
+                  <small class="text-muted">All Night &bull; <span class="text-danger fw-semibold">SAVE 25%</span></small>
+                </div>
+                <div class="text-end">
+                  <div class="small text-muted text-decoration-line-through">Rs. 4,800</div>
+                  <strong class="text-danger">Rs. 3,600</strong>
+                </div>
+              </div>
+
+              <div class="dash-offer-row">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80" alt="The Squad Tower Feast" class="dash-thumb">
+                <div class="flex-grow-1">
+                  <div class="fw-bold">The Squad Tower Feast</div>
+                  <small class="text-muted">Group Deal &bull; <span class="text-danger fw-semibold">MOST POPULAR</span></small>
+                </div>
+                <div class="text-end">
+                  <div class="small text-muted text-decoration-line-through">Rs. 9,500</div>
+                  <strong class="text-danger">Rs. 7,450</strong>
+                </div>
+              </div>
+
+              <div class="dash-offer-row">
+                <img src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&w=800&q=80" alt="Triple Pint Sundowner" class="dash-thumb">
+                <div class="flex-grow-1">
+                  <div class="fw-bold">Triple Pint Sundowner</div>
+                  <small class="text-muted">5 PM – 8 PM &bull; <span class="text-danger fw-semibold">BUY 2 GET 1</span></small>
+                </div>
+                <div class="text-end">
+                  <div class="small text-muted text-decoration-line-through">Rs. 2,250</div>
+                  <strong class="text-danger">Rs. 1,500</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Add/Update Form + Table Bookings -->
+      <div class="row g-4" id="quick-manage">
+        <div class="col-lg-5">
+          <div class="dash-card">
+            <div class="dash-card-head">
+              <h2>Quick Item Form</h2>
+              <span class="dash-pill-note">Menu / Offer</span>
+            </div>
+
+            <form action="#" method="post">
+              <div class="mb-3">
+                <label for="dTitle" class="form-label">Item / Offer Title</label>
+                <input type="text" class="form-control dash-input" id="dTitle" name="title" placeholder="e.g. Lion Lager Pint" required>
+              </div>
+              <div class="row g-2 mb-3">
+                <div class="col-6">
+                  <label for="dType" class="form-label">Type</label>
+                  <select class="form-select dash-input" id="dType" name="type">
+                    <option value="beer">Beer</option>
+                    <option value="bite">Bite</option>
+                    <option value="offer">Offer</option>
+                  </select>
+                </div>
+                <div class="col-6">
+                  <label for="dPrice" class="form-label">Price</label>
+                  <input type="text" class="form-control dash-input" id="dPrice" name="price" placeholder="Rs. 750" required>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="dDesc" class="form-label">Short Description</label>
+                <textarea class="form-control dash-input" id="dDesc" name="desc" rows="2" placeholder="Crisp, golden, ice cold."></textarea>
+              </div>
+              <div class="d-flex gap-2">
+                <button type="submit" class="btn dash-btn-red flex-grow-1">
+                  <i class="bi bi-check-lg"></i> Save Item
+                </button>
+                <button type="reset" class="btn dash-btn-ghost">Clear</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-7" id="bookings-overview">
+          <div class="dash-card h-100">
+            <div class="dash-card-head">
+              <h2>Upcoming Table Requests</h2>
+              <span class="dash-pill-note">Today</span>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table dash-table align-middle mb-0">
+                <thead>
+                  <tr>
+                    <th>Guest</th>
+                    <th>Guests</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="fw-bold">Kasun Silva</div>
+                      <small class="text-muted">+94 77 412 8890</small>
+                    </td>
+                    <td>5 to 8</td>
+                    <td>7:30 PM</td>
+                    <td><span class="status-tag confirmed">Confirmed</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="fw-bold">Tharushi Fernando</div>
+                      <small class="text-muted">+94 71 903 4412</small>
+                    </td>
+                    <td>3 to 4</td>
+                    <td>8:15 PM</td>
+                    <td><span class="status-tag pending">Pending</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="fw-bold">Dinesh Perera</div>
+                      <small class="text-muted">+94 76 550 2319</small>
+                    </td>
+                    <td>9 or more</td>
+                    <td>9:00 PM</td>
+                    <td><span class="status-tag confirmed">Tower Table</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>

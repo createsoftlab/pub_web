@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Red Tap Pub</title>
+  <meta name="description" content="Get in touch with Red Tap Pub for table bookings, group nights, WhatsApp inquiries, and directions.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-cup-straw"></i> Red Tap
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-ember" href="index.html#reserve">Book a table</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ CONTACT HERO ============ -->
+  <header class="page-hero">
+    <div class="container position-relative z-2">
+      <div class="open-sign mb-3">
+        <span class="dot"></span> Bar &amp; Kitchen Open &bull; <strong>Walk-ins &amp; Group Tables Welcome</strong>
+      </div>
+      <h1 class="hero-title">
+        <span class="line">Drop a line.</span>
+        <span class="line red">Find the red glow.</span>
+      </h1>
+      <p class="hero-sub">Planning a Friday crew night, reserving a booth, or asking about tonight's draughts? Message us directly or chat on WhatsApp.</p>
+    </div>
+  </header>
+
+  <!-- ============ FORM + CONTACT DETAILS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-4 g-lg-5 align-items-stretch">
+
+        <!-- Contact Form -->
+        <div class="col-lg-7 reveal" style="--delay: 0.05s;">
+          <div class="contact-panel h-100">
+            <span class="offer-cat">Send a Message</span>
+            <h2 class="display-title mb-2">Contact Us</h2>
+            <p class="about-copy mb-4">Tell us your name, email, and what you need. Our floor team checks messages daily.</p>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contactName" class="form-label">Your Name</label>
+                  <input type="text" class="form-control dark-input" id="contactName" name="name" placeholder="Your name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contactEmail" class="form-label">Email Address</label>
+                  <input type="email" class="form-control dark-input" id="contactEmail" name="email" placeholder="you@example.com" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="contactMessage" class="form-label">Message</label>
+                  <textarea class="form-control dark-input" id="contactMessage" name="message" rows="5" placeholder="Table for 6 at 8 PM, tower combo question, or event inquiry..." required></textarea>
+                  <div class="invalid-feedback">Please write a short message.</div>
+                </div>
+
+                <div class="col-12 pt-2 d-flex flex-wrap align-items-center justify-content-between gap-3">
+                  <button type="submit" class="btn btn-ember btn-lg">
+                    <span>Send Message</span>
+                    <i class="bi bi-send-fill ms-1"></i>
+                  </button>
+                  <span class="small-text"><i class="bi bi-shield-check text-danger me-1"></i> Replies usually within a few hours</span>
+                </div>
+              </div>
+
+              <div class="form-alert mt-3" id="contactStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Details Cards -->
+        <div class="col-lg-5 reveal" style="--delay: 0.15s;">
+          <div class="d-flex flex-column gap-3 h-100">
+
+            <div class="info-tile">
+              <div class="info-icon"><i class="bi bi-whatsapp"></i></div>
+              <div class="info-content">
+                <span class="info-label">Instant Chat</span>
+                <h3>WhatsApp Desk</h3>
+                <p>+94 77 248 9100</p>
+                <a href="https://wa.me/94772489100?text=Hi%20Red%20Tap%20Pub%2C%20I%20would%20like%20to%20ask%20about%20a%20table." target="_blank" rel="noopener noreferrer" class="info-link">
+                  Chat on WhatsApp <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="info-tile">
+              <div class="info-icon"><i class="bi bi-telephone-inbound-fill"></i></div>
+              <div class="info-content">
+                <span class="info-label">Phone Lines</span>
+                <h3>Contact Numbers</h3>
+                <p>
+                  <a href="tel:+94912248100">+94 91 224 8100</a> (Bar &amp; Bookings)<br>
+                  <a href="tel:+94715893200">+94 71 589 3200</a> (Events &amp; Group Towers)
+                </p>
+              </div>
+            </div>
+
+            <div class="info-tile">
+              <div class="info-icon"><i class="bi bi-envelope-at-fill"></i></div>
+              <div class="info-content">
+                <span class="info-label">Direct Mail</span>
+                <h3>Email Addresses</h3>
+                <p>
+                  <a href="mailto:hello@redtappub.lk">hello@redtappub.lk</a> &bull; General &amp; Bookings<br>
+                  <a href="mailto:events@redtappub.lk">events@redtappub.lk</a> &bull; Private Nights &amp; Promos
+                </p>
+              </div>
+            </div>
+
+            <div class="info-tile">
+              <div class="info-icon"><i class="bi bi-clock-history"></i></div>
+              <div class="info-content">
+                <span class="info-label">Hours &amp; Policy</span>
+                <h3>Open Daily</h3>
+                <p>Mon &ndash; Sun: 4:00 PM &ndash; 12:30 AM &bull; Happy Hour 5:00 PM &ndash; 8:00 PM (18+ only)</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GOOGLE MAP EMBED WITH ANIMATED CARS ============ -->
+  <section class="section section-alt" id="map-section">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 section-head reveal">
+        <div>
+          <span class="offer-cat">Google Maps &amp; Traffic Overlay</span>
+          <h2>Find Red Tap Pub</h2>
+          <p class="mb-0">Live Google Map embed with animated street traffic and quick directions.</p>
+        </div>
+        <button type="button" class="btn btn-outline-foam" id="toggleTrafficBtn">
+          <i class="bi bi-car-front-fill me-1"></i> Pause Cars
+        </button>
+      </div>
+
+      <div class="pub-map-shell reveal" id="pubMapShell" style="--delay: 0.1s;">
+        <div class="pub-map-canvas gmap-mode">
+
+          <!-- Google Maps Embed Iframe -->
+          <iframe
+            class="gmap-iframe"
+            src="https://maps.google.com/maps?q=Galle%20Fort%2C%20Sri%20Lanka&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="Red Tap Pub Google Map Location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+
+          <!-- Subtle Dark Tint Over Map -->
+          <div class="gmap-tint" aria-hidden="true"></div>
+
+          <!-- Animated Cars Moving Across Map -->
+          <div class="car-lane gmap-lane-east">
+            <div class="car-sprite car-red" title="Eastbound car">
+              <i class="bi bi-car-front-fill"></i>
+            </div>
+          </div>
+
+          <div class="car-lane gmap-lane-west">
+            <div class="car-sprite car-amber" title="Westbound car">
+              <i class="bi bi-car-front-fill"></i>
+            </div>
+          </div>
+
+          <div class="car-lane gmap-lane-south">
+            <div class="car-sprite car-white" title="Southbound car">
+              <i class="bi bi-car-front-fill"></i>
+            </div>
+          </div>
+
+          <div class="car-lane gmap-lane-north">
+            <div class="car-sprite car-crimson" title="Northbound car">
+              <i class="bi bi-car-front-fill"></i>
+            </div>
+          </div>
+
+          <!-- Floating Address Card -->
+          <div class="map-info-card gmap-card" id="mapInfoCard">
+            <div class="d-flex justify-content-between align-items-start gap-2">
+              <div>
+                <span class="offer-cat d-block mb-1">Red Tap Flagship</span>
+                <h4>48 Red Tap Avenue</h4>
+              </div>
+              <span class="badge-live"><i class="bi bi-geo-alt-fill"></i> Open Tonight</span>
+            </div>
+            <p class="small-text mb-3">Tap "Open in Google Maps" for turn-by-turn navigation, parking spots, and live route times.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="https://www.google.com/maps/search/?api=1&query=Galle+Fort+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ember">
+                Open in Google Maps <i class="bi bi-arrow-up-right"></i>
+              </a>
+              <button type="button" class="btn btn-sm btn-outline-foam" id="copyAddressBtn">
+                <i class="bi bi-clipboard"></i> Copy Address
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand" href="index.html"><i class="bi bi-cup-straw"></i> Red Tap</a>
+          <p class="mt-3 small-text">Beer, bites and good company since 2017.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://wa.me/94772489100" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Pages</h4>
+          <ul class="foot-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Menu</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Categories</h4>
+          <ul class="foot-links">
+            <li><a href="products.html?cat=draught">Draught</a></li>
+            <li><a href="products.html?cat=bottles">Bottles</a></li>
+            <li><a href="products.html?cat=bites">Bites</a></li>
+            <li><a href="products.html?cat=spirits">Spirits</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h4>Weekly offers by email</h4>
+          <form class="news" id="newsForm" novalidate>
+            <input type="email" class="form-control" id="newsEmail" placeholder="you@example.com" aria-label="Email address" required>
+            <button class="btn btn-ember" type="submit">Join</button>
+          </form>
+          <small class="small-text d-block mt-2" id="newsMsg"></small>
+        </div>
+      </div>
+      <hr>
+      <div class="d-flex flex-wrap justify-content-between gap-2 small-text">
+        <span>&copy; <span id="year">2026</span> Red Tap Pub. Entry for ages 18 and over.</span>
+        <span>Please drink responsibly.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Dynamic footer year
+      const yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Scroll reveal animation
+      const reveals = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      reveals.forEach((el) => observer.observe(el));
+
+      // Contact form submission & validation
+      const form = document.getElementById("contactForm");
+      const statusBox = document.getElementById("contactStatus");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const nameInput = document.getElementById("contactName");
+        const emailInput = document.getElementById("contactEmail");
+        const msgInput = document.getElementById("contactMessage");
+
+        form.classList.add("was-validated");
+
+        if (!form.checkValidity()) {
+          statusBox.className = "form-alert mt-3 is-error";
+          statusBox.innerHTML = '<i class="bi bi-exclamation-circle-fill me-2"></i>Please fill out your name, a valid email, and your message.';
+          return;
+        }
+
+        statusBox.className = "form-alert mt-3 is-success";
+        statusBox.innerHTML = `<i class="bi bi-check-circle-fill me-2"></i>Thanks, <strong>${nameInput.value.trim()}</strong>! Your message is ready for <strong>${emailInput.value.trim()}</strong> — our team at Red Tap Pub will follow up shortly.`;
+        form.reset();
+        form.classList.remove("was-validated");
+        msgInput.blur();
+      });
+
+      // Traffic animation toggle
+      const toggleTrafficBtn = document.getElementById("toggleTrafficBtn");
+      const mapShell = document.getElementById("pubMapShell");
+      let paused = false;
+
+      toggleTrafficBtn.addEventListener("click", () => {
+        paused = !paused;
+        mapShell.classList.toggle("traffic-paused", paused);
+        toggleTrafficBtn.innerHTML = paused
+          ? '<i class="bi bi-play-fill me-1"></i> Resume Cars'
+          : '<i class="bi bi-car-front-fill me-1"></i> Pause Cars';
+      });
+
+      // Copy address helper
+      const copyBtn = document.getElementById("copyAddressBtn");
+      copyBtn.addEventListener("click", async () => {
+        const addressText = "48 Red Tap Avenue";
+        try {
+          await navigator.clipboard.writeText(addressText);
+          copyBtn.innerHTML = '<i class="bi bi-check2"></i> Copied';
+          setTimeout(() => {
+            copyBtn.innerHTML = '<i class="bi bi-clipboard"></i> Copy Address';
+          }, 2000);
+        } catch {
+          copyBtn.innerHTML = '<i class="bi bi-clipboard-check"></i> 48 Red Tap Ave';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
